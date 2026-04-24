@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReachNettings | Bird Net, Safety Net & Sports Net Installation</title>
+  <meta name="description" content="Trusted netting installation experts in Jaipur and Delhi-NCR since 2008. Bird net, safety net, cricket net, mosquito net and industrial netting solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f2d57;
+      --navy-2: #173a6a;
+      --orange: #ff7a12;
+      --orange-soft: #fff0e4;
+      --slate: #5a6f8f;
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --line: #dbe4f0;
+      --text: #0e274b;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      font-family: "Manrope", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      scroll-behavior: smooth;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: min(1200px, 92vw);
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,0.94);
+      border-bottom: 1px solid #edf2f9;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 84px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .brand-badge {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 34px;
+      background: linear-gradient(145deg, #ff8d2e 0%, #2a3354 78%);
+      box-shadow: 0 10px 20px rgba(15,45,87,0.16);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-weight: 700;
+      color: #3d4d67;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      padding: 14px 28px;
+      font-weight: 800;
+      border: 0;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #fff;
+      box-shadow: 0 12px 24px rgba(255,122,18,.3);
+    }
+
+    .btn-primary:hover { transform: translateY(-1px); }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--navy);
+      border: 1px solid var(--line);
+    }
+
+    .hero {
+      padding: 60px 0 44px;
+      background: radial-gradient(circle at 80% 0%, #ffe8d7 0%, transparent 26%), var(--bg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .kicker {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #a24600;
+      background: var(--orange-soft);
+      border: 1px solid #ffd8b9;
+    }
+
+    h1 {
+      margin: 18px 0;
+      font-size: clamp(2.1rem, 4.5vw, 4rem);
+      line-height: 1.03;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+      color: #3e5a80;
+      max-width: 760px;
+      line-height: 1.55;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      margin: 28px 0 34px;
+      flex-wrap: wrap;
+    }
+
+    .chips {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      max-width: 760px;
+    }
+
+    .chip {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .chip strong { font-size: 1.65rem; display: block; margin-bottom: 4px; }
+    .chip span { color: var(--slate); font-weight: 600; font-size: .95rem; }
+
+    .form-card {
+      background: #fff;
+      border-radius: 28px;
+      padding: 18px;
+      border: 1px solid #e5edf7;
+      box-shadow: 0 28px 60px rgba(15,45,87,.11);
+    }
+
+    .form-image {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+
+    .form-card h3 { margin: 0 0 8px; font-size: 1.9rem; }
+    .form-card p { margin-top: 0; color: var(--slate); }
+
+    .form-row { display: grid; gap: 11px; }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: #fdfefe;
+      border-radius: 13px;
+      padding: 14px 15px;
+      font: inherit;
+      color: #163258;
+    }
+
+    textarea { min-height: 92px; resize: vertical; }
+
+    section {
+      padding: 70px 0;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr .8fr;
+      gap: 16px;
+      align-items: end;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.8rem, 3.6vw, 3.55rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .muted { color: var(--slate); font-size: 1.1rem; line-height: 1.5; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap: 15px;
+    }
+
+    .service {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    .service h3 { margin: 8px 0; font-size: 1.5rem; }
+    .service p { color: var(--slate); margin: 0 0 14px; line-height: 1.4; }
+    .service a { color: #fa6f00; font-weight: 800; }
+
+    .trust-band {
+      background: linear-gradient(90deg, #0f2d57, #142f53 70%, #5e3f35 100%);
+      color: #f5f9ff;
+      border-radius: 28px;
+      padding: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .process {
+      background: #f8f4eb;
+      border-top: 1px solid #f0e5d2;
+      border-bottom: 1px solid #f0e5d2;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0,1fr));
+      gap: 14px;
+    }
+
+    .step {
+      background: #fff;
+      border: 1px solid #f1d9bc;
+      border-radius: 20px;
+      padding: 22px;
+    }
+
+    .step-num {
+      width: 46px;
+      height: 46px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.4rem;
+      color: #fff;
+      background: var(--navy);
+      margin-bottom: 14px;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 14px;
+    }
+
+    details {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+
+    summary { font-weight: 800; font-size: 1.35rem; cursor: pointer; }
+    details p { color: var(--slate); line-height: 1.5; margin: 14px 0 4px; }
+
+    footer {
+      background: #082140;
+      color: #deedff;
+      padding: 60px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
+      gap: 24px;
+    }
+
+    .footer-grid h4 { margin-top: 0; color: #fff; font-size: 1.6rem; }
+    .footer-grid a, .footer-grid p { color: #c8d8f1; line-height: 1.6; margin: 0 0 8px; }
+
+    @media (max-width: 1100px) {
+      .hero-grid, .section-head { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .process-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .chips { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+      .brand { font-size: 33px; }
+      .brand-badge { width: 48px; height: 48px; font-size: 30px; }
+      .services-grid, .faq-grid, .chips, .process-grid, .footer-grid { grid-template-columns: 1fr; }
+      .topbar .container { font-size: 13px; }
+      section { padding: 58px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>Serving Jaipur & Delhi-NCR since 2008</span>
+      <span>Call: +91 8800883150 | Email: info@reachnettings.com</span>
+    </div>
+  </div>
+
+  <header>
+    <nav class="container nav" aria-label="Primary">
+      <a class="brand" href="#">
+        <span class="brand-badge">R</span> ReachNettings
+      </a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQs</a>
+      </div>
+      <a href="#enquiry" class="btn btn-primary">Book a Visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="enquiry">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Trusted netting installation experts</span>
+          <h1>Bird Net, Safety Net & Sports Net Installation in Jaipur and Delhi.</h1>
+          <p class="lead">Premium netting solutions for homes, balconies, schools, factories and construction sites — with site measurement, custom sizing and professional installation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+918800883150">Call Now</a>
+            <a class="btn btn-outline" href="https://wa.me/918800883150" target="_blank" rel="noopener">WhatsApp Quote</a>
+          </div>
+          <div class="chips">
+            <div class="chip"><strong>Since 2008</strong><span>Long-term netting experience</span></div>
+            <div class="chip"><strong>Jaipur + Delhi</strong><span>Local service support</span></div>
+            <div class="chip"><strong>Custom Fit</strong><span>Measured & installed properly</span></div>
+          </div>
+        </div>
+
+        <aside class="form-card" aria-label="Quick enquiry form">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Modern house balcony where safety net can be installed" class="form-image" />
+          <h3>Get a quick quotation</h3>
+          <p>Share your requirement. Our team will call back with the right solution.</p>
+          <form class="form-row">
+            <input type="text" placeholder="Your Name" />
+            <input type="tel" placeholder="Mobile Number" />
+            <select>
+              <option>Service Required</option>
+              <option>HDPE Bird Net</option>
+              <option>Invisible Safety Grill</option>
+              <option>Cricket Net</option>
+              <option>Construction Safety Net</option>
+              <option>Pleated Mosquito Net Door</option>
+            </select>
+            <textarea placeholder="Location / Approx. size / Requirement"></textarea>
+            <button class="btn btn-primary" type="submit">Request Call Back</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>One partner for every netting requirement</h2>
+          <p class="muted">Clear service categories help visitors instantly choose what they need and move toward enquiry.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service"><h3>HDPE Bird Net</h3><p>Durable anti-bird netting for balconies, ducts, shafts and open areas.</p><a href="#">Know More →</a></article>
+          <article class="service"><h3>Invisible Safety Grill</h3><p>Modern balcony safety solution with clean aesthetics and open visibility.</p><a href="#">Know More →</a></article>
+          <article class="service"><h3>Cricket Net</h3><p>Practice nets for academies, schools, rooftops, grounds and private spaces.</p><a href="#">Know More →</a></article>
+          <article class="service"><h3>Child & Pet Safety Net</h3><p>Balcony and window safety nets designed for family protection.</p><a href="#">Know More →</a></article>
+          <article class="service"><h3>Construction Safety Net</h3><p>Reliable safety netting for construction, warehouses and industrial use.</p><a href="#">Know More →</a></article>
+          <article class="service"><h3>Pleated Mosquito Net Door</h3><p>Fresh air without mosquitoes, with clean fitting for doors and windows.</p><a href="#">Know More →</a></article>
+          <article class="service"><h3>Bird Spikes</h3><p>Prevents bird perching and nesting on ledges, AC units and parapets.</p><a href="#">Know More →</a></article>
+          <article class="service"><h3>Industrial Bird Net</h3><p>Heavy-duty protection for factories, sheds, warehouses and plants.</p><a href="#">Know More →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us">
+      <div class="container">
+        <div class="trust-band">
+          <h2 style="margin:0;color:#fff;font-size:clamp(1.9rem,4vw,3rem)">Built for safety, cleanliness and long-lasting protection.</h2>
+          <a href="tel:+918800883150" class="btn btn-primary">Speak to an Expert</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple enquiry-to-installation process</h2>
+          <p class="muted">A clear process builds confidence and reduces hesitation for first-time buyers.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="step"><div class="step-num">1</div><h3>Share Requirement</h3><p class="muted">Call, WhatsApp or submit the enquiry form.</p></article>
+          <article class="step"><div class="step-num">2</div><h3>Site Assessment</h3><p class="muted">Team understands size, purpose and installation area.</p></article>
+          <article class="step"><div class="step-num">3</div><h3>Right Product</h3><p class="muted">Material is suggested based on use and durability needs.</p></article>
+          <article class="step"><div class="step-num">4</div><h3>Custom Fitting</h3><p class="muted">Net is prepared and installed as per site measurement.</p></article>
+          <article class="step"><div class="step-num">5</div><h3>Final Check</h3><p class="muted">Installation is checked for finish, safety and proper tension.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Questions customers usually ask before booking</h2>
+          <p class="muted">FAQs help SEO and also reduce customer doubt before enquiry.</p>
+        </div>
+        <div class="faq-grid">
+          <details open><summary>Do you provide net installation in Jaipur?</summary><p>Yes, ReachNettings serves Jaipur along with Delhi-NCR for different netting requirements.</p></details>
+          <details><summary>Can you make nets according to custom size?</summary><p>Yes. Our team takes site measurements and prepares custom-fit netting for each area.</p></details>
+          <details><summary>Which net is suitable for pigeon protection?</summary><p>HDPE and nylon bird nets are commonly used for balcony and duct pigeon control.</p></details>
+          <details><summary>Do you provide sports nets?</summary><p>Yes, we install cricket net and football net systems for homes, schools and academies.</p></details>
+          <details><summary>Do you provide safety nets for children and pets?</summary><p>Absolutely. Child and pet safety nets are one of our most requested services.</p></details>
+          <details><summary>How can I get a quotation?</summary><p>Call +91 8800883150, message us on WhatsApp, or submit the form for a quick callback.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>ReachNettings</h4>
+        <p>One-step solution for bird net, safety net, sports net, mosquito net, invisible grille and industrial netting needs.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#services">Services</a></p>
+        <p><a href="#why-us">Why Us</a></p>
+        <p><a href="#process">Process</a></p>
+        <p><a href="#faq">FAQs</a></p>
+      </div>
+      <div>
+        <h4>Popular Services</h4>
+        <p>HDPE Bird Net</p>
+        <p>Invisible Safety Grill</p>
+        <p>Cricket Net</p>
+        <p>Construction Safety Net</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><strong>Delhi Office:</strong><br>A - 10/4, Rewari Line, Industrial Area,<br>Mayapuri, Phase - 1, New Delhi - 110064</p>
+        <p><strong>Jaipur Office:</strong><br>302, Radhay Govind Chambers, Sansar Chand Road, Jaipur 302001</p>
+        <p>+91 8800883150<br>011-46551541<br>info@reachnettings.com</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
